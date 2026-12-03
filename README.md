@@ -12,7 +12,7 @@ I'm an undergraduate student pursuing Artificial Intelligence and Data Science.
 
 I'm interested in how computation, data and intelligent systems can help us understand complex questions and build useful applications.
 
-I enjoy exploring ideas through hackathons, independent experiments and collaborative projects. My interests span artificial intelligence, scientific computing, astronomy, Earth observation, space technology and climate-related applications.
+I enjoy exploring ideas through hackathons, independent experiments and collaborative projects. My interests span artificial intelligence, scientific computing, astronomy, astrophysics, planetary science, space science and exploration, and space technology.
 
 I'm continuously learning, experimenting with tools and developing a better understanding of how technology moves from an idea to an implementation.
 
@@ -74,9 +74,7 @@ These are experimental learning builds, not operational scientific or engineerin
 - Astrophysics
 - Space Science & Exploration
 - Space Technology & Satellite Systems
-- Earth Observation & Remote Sensing
 - Scientific Computing & Simulation
-- Climate Technology
 - Sports Analytics
 
 ---
@@ -100,7 +98,7 @@ These are experimental learning builds, not operational scientific or engineerin
 - Strengthening programming and problem-solving skills
 - Building software engineering fundamentals
 - Exploring artificial intelligence and machine learning
-- Working with scientific and geospatial datasets
+- Working with scientific datasets
 - Learning computational modelling and simulation
 - Improving development workflows and collaborative practices
 
