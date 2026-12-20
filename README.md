@@ -15,17 +15,13 @@
 
 <br/>
 
-## ✦ FIELD NOTES
+## About
 
 I'm an AI &amp; Data Science undergraduate interested in using computation to investigate questions that span **Earth observation, astronomy and space technology**.
 
 I like working at the intersection of data, geospatial analysis and software: taking a question, finding a way to represent it, and building an experiment around it. Hackathons and independent builds give me opportunities to test ideas, work with others and learn by implementation.
 
-> **Current direction:** intelligent systems · scientific computing · Earth &amp; space data
-
----
-
-## ⌁ SELECTED MISSIONS
+## Featured Projects
 
 A few projects from hackathons and collaborative builds.
 
@@ -65,7 +61,7 @@ A Gemini-powered emergency triage and dispatch concept for hotels and resorts, w
 </td>
 <td width="50%" valign="top">
 
-### ◈ Candidate Radar
+### Candidate Radar
 <sub>Redrob India Runs Data &amp; AI Challenge 2026</sub>
 
 An explainable candidate-ranking system designed to match job descriptions with candidate profiles.
@@ -76,9 +72,8 @@ An explainable candidate-ranking system designed to match job descriptions with 
 </tr>
 </table>
 
----
 
-## ⟡ THE EXPERIMENT DECK
+## Experimental Builds
 
 Eight small space-themed application experiments built while comparing how different AI coding assistants translate a consistent prompting approach into working prototypes.
 
@@ -100,9 +95,8 @@ Eight small space-themed application experiments built while comparing how diffe
 <sub>These are exploratory learning prototypes, not operational scientific or engineering systems.</sub>
 </details>
 
----
 
-## ⌘ TOOLKIT
+## Technologies & Tools
 
 <div align="center">
 
@@ -129,9 +123,8 @@ Eight small space-themed application experiments built while comparing how diffe
 
 </div>
 
----
 
-## ◉ AREAS I'M EXPLORING
+## Areas of Interest
 
 <div align="center">
 
@@ -149,13 +142,9 @@ Eight small space-themed application experiments built while comparing how diffe
 `Sports Analytics`
 
 </div>
----
 
 <div align="center">
-  <br/>
-  <sub>THE ARCHIVE IS ALWAYS IN PROGRESS.</sub>
-  <h3>Curiosity finds the question.<br/>Computation gives it a way forward.</h3>
-  <a href="https://linkedin.com/in/b-r-devamayookha-627305375">LET'S CONNECT ↗</a>
-  <br/><br/>
-  <sub>© B R DEVAMAYOOKHA · BUILT WITH CURIOSITY</sub>
+  <a href="https://linkedin.com/in/b-r-devamayookha-627305375">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/devamayookha">GitHub</a>
 </div>
