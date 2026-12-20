@@ -138,23 +138,6 @@ Eight small space-themed application experiments built while comparing how diffe
 
 
 <div align="center">
-
-**SCIENCE · SPACE · COMPUTATION**
-
-`Artificial Intelligence & Data Science` &nbsp; `Astronomy & Planetary Science`  
-`Astrophysics` &nbsp; `Space Science & Exploration`  
-`Space Technology & Satellite Systems`  
-`Scientific Computing & Simulation` &nbsp; `Geospatial Analysis`
-
-<br/>
-
-**SPORTS · ANALYTICS**
-
-`Sports Analytics`
-
-</div>
-
-<div align="center">
   <a href="https://linkedin.com/in/b-r-devamayookha-627305375">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/devamayookha">GitHub</a>
