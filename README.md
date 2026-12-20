@@ -133,10 +133,22 @@ Eight small space-themed application experiments built while comparing how diffe
 
 ## ◉ AREAS I'M EXPLORING
 
-Earth Observation &nbsp;·&nbsp; Remote Sensing &nbsp;·&nbsp; Space Technology  
-Astronomy &nbsp;·&nbsp; Planetary Science &nbsp;·&nbsp; Scientific Computing  
-Geospatial Analysis &nbsp;·&nbsp; AI &amp; Data Science &nbsp;·&nbsp; Simulation
+<div align="center">
 
+**SCIENCE · SPACE · COMPUTATION**
+
+`Artificial Intelligence & Data Science` &nbsp; `Astronomy & Planetary Science`  
+`Astrophysics` &nbsp; `Space Science & Exploration`  
+`Space Technology & Satellite Systems`  
+`Scientific Computing & Simulation` &nbsp; `Geospatial Analysis`
+
+<br/>
+
+**SPORTS · ANALYTICS**
+
+`Sports Analytics`
+
+</div>
 ---
 
 <div align="center">
