@@ -128,6 +128,17 @@ Eight small space-themed application experiments built while comparing how diffe
 
 <div align="center">
 
+`Artificial Intelligence & Data Science` &nbsp; `Astronomy & Planetary Science`  
+`Astrophysics` &nbsp; `Space Science & Exploration`  
+`Space Technology & Satellite Systems`  
+`Scientific Computing & Simulation` &nbsp; `Geospatial Analysis`  
+`Sports Analytics`
+
+</div>
+
+
+<div align="center">
+
 **SCIENCE · SPACE · COMPUTATION**
 
 `Artificial Intelligence & Data Science` &nbsp; `Astronomy & Planetary Science`  
